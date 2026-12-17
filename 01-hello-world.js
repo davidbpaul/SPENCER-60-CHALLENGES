@@ -12,4 +12,3 @@
 // ---------------------------------------------------------------------------
 // Hint (try it on your own first):
 // Use console.log() to display text.
-console.log("Hello, World!")
