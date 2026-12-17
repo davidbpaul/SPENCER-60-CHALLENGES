@@ -1,0 +1,9 @@
+{
+  "name": "spencer-60-challenges",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JavaScript fundamentals: 60 coding challenges with a progress checker",
+  "scripts": {
+    "check": "node check.js"
+  }
+}
